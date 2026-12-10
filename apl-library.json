@@ -1,20 +1,20 @@
 {
-  "name": "yantrix",
-  "package": "yantrix",
-  "version": "1.0.0",
-  "title": "مكتبة yantrix للغة APL",
-  "description": "مكتبة yantrix للغة APL. كلمات عربية للغة APL تلف حزمة yantrix.",
-  "entry": "yantrix_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "yantrix"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "yantrix"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-yantrix"
+ "name": "yantrix",
+ "package": "yantrix",
+ "version": "1.0.0",
+ "title": "مكتبة yantrix للغة APL",
+ "description": "بناء وكلاء بمخطّطات وأدوات محكومة بأسماء عربية: الرسوم والإعداد.",
+ "entry": "yantrix_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "yantrix"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "yantrix"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-yantrix"
 }
